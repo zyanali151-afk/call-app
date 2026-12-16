@@ -141,7 +141,7 @@ class _CallEndedScreen extends ConsumerWidget {
           Icon(
             isMissed ? Icons.call_missed_rounded : Icons.call_end_rounded,
             size: 80,
-            color: isMissed ? context.glass.error : Colors.white,
+            color: isMissed ? Colors.red.shade700 : Colors.white,
           ),
           const SizedBox(height: 24),
           Text(

@@ -1,4 +1,7 @@
 import 'dart:ui' as ui;
+import 'package:flutter/services.dart';
+import 'dart:ui' as ui;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
@@ -80,7 +83,7 @@ class LiquidGlassCard extends StatelessWidget {
             ? BorderRadius.circular(radius)
             : BorderRadius.circular(radius),
         child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: blurSigmaX, sigmaY: blurSigmaY),
+          filter: ui.ui.ui.ui.ImageFilter.blur(sigmaX: blurSigmaX, sigmaY: blurSigmaY),
           child: Container(
             decoration: BoxDecoration(
               color: overlay,
@@ -141,7 +144,7 @@ class _GlassTapRegionState extends State<_GlassTapRegion> {
 
   void _onTapDown(TapDownDetails details) {
     setState(() => _scale = 0.96);
-    ui.HapticFeedback.lightImpact();
+    HapticFeedback.lightImpact();
   }
 
   void _onTapUp(TapUpDetails details) {

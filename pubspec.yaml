@@ -68,3 +68,7 @@ flutter:
           weight: 600
         - asset: assets/fonts/SFProDisplay-Bold.ttf
           weight: 700
+
+dependency_overrides:
+  record_linux: 0.7.2
+  record_platform_interface: 1.6.0

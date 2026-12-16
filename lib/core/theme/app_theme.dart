@@ -1,4 +1,7 @@
+import 'dart:ui' show lerpDouble;
+import 'dart:ui' show lerpDouble;
 import 'package:flutter/material.dart';
+import 'dart:ui' show lerpDouble;
 import 'package:google_fonts/google_fonts.dart';
 
 /// Liquid Glass color palette — dark & light with iOS vibe (SF Pro / Inter inspired).
@@ -266,4 +269,20 @@ class LiquidGlassThemeData {
 /// Convenience to read LiquidGlassTheme from context.
 extension LiquidGlassThemeContext on BuildContext {
   LiquidGlassTheme get glass => Theme.of(this).extension<LiquidGlassTheme>()!;
+}
+
+// Add this extension at the end of the file
+extension LiquidGlassThemeContext on BuildContext {
+  LiquidGlassTheme get glass =>
+      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
+}
+
+extension LiquidGlassThemeContext on BuildContext {
+  LiquidGlassTheme get glass =>
+      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
+}
+
+extension LiquidGlassThemeContext on BuildContext {
+  LiquidGlassTheme get glass =>
+      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
 }

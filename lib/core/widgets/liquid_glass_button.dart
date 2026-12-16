@@ -1,4 +1,7 @@
 import 'dart:ui' as ui;
+import 'package:flutter/services.dart';
+import 'dart:ui' as ui;
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
@@ -54,7 +57,7 @@ class _LiquidGlassButtonState extends State<LiquidGlassButton> {
   void _handleTapDown(TapDownDetails details) {
     if (!widget.enabled || widget.loading) return;
     setState(() => _scale = 0.94);
-    ui.HapticFeedback.lightImpact();
+    HapticFeedback.lightImpact();
   }
 
   void _handleTapUp(TapUpDetails details) {
@@ -107,7 +110,7 @@ class _LiquidGlassButtonState extends State<LiquidGlassButton> {
       child: ClipRRect(
         borderRadius: BorderRadius.circular(widget.radius),
         child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: glass.blurSigmaX * 0.6, sigmaY: glass.blurSigmaY * 0.6),
+          filter: ui.ui.ui.ui.ImageFilter.blur(sigmaX: glass.blurSigmaX * 0.6, sigmaY: glass.blurSigmaY * 0.6),
           child: Center(
             child: widget.loading
                 ? (widget.loadingIndicator ??
@@ -154,9 +157,9 @@ class _LiquidGlassButtonState extends State<LiquidGlassButton> {
       case LiquidGlassButtonVariant.ghost:
         return (Colors.transparent, glass.border, glass.textPrimary, glass.highlight);
       case LiquidGlassButtonVariant.danger:
-        return (LiquidGlassTheme.of(context).accent.withOpacity(0.9), LiquidGlassTheme.of(context).accent, Colors.white, Colors.white);
+        return (context.glass.accent.withOpacity(0.9), context.glass.accent, Colors.white, Colors.white);
       case LiquidGlassButtonVariant.success:
-        return (LiquidGlassTheme.of(context).accent.withOpacity(0.9), LiquidGlassTheme.of(context).accent, Colors.white, Colors.white);
+        return (context.glass.accent.withOpacity(0.9), context.glass.accent, Colors.white, Colors.white);
     }
   }
 }

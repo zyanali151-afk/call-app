@@ -1,3 +1,6 @@
+import '../../core/providers/call_providers.dart';
+import '../../core/providers/call_providers.dart';
+import '../../core/providers/call_providers.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -67,7 +70,7 @@ class _IncomingCallScreenState extends ConsumerState<IncomingCallScreen> {
                     LiquidGlassCard(
                       shape: BoxShape.circle,
                       radius: 75,
-                      width: 150,
+                      
                       height: 150,
                       child: ClipOval(
                         child: (call.callerPhotoUrl != null &&
@@ -75,7 +78,7 @@ class _IncomingCallScreenState extends ConsumerState<IncomingCallScreen> {
                             ? Image.network(
                                 call.callerPhotoUrl!,
                                 fit: BoxFit.cover,
-                                width: 150,
+                                
                                 height: 150,
                                 errorBuilder: (_, __, ___) =>
                                     const _AvatarPlaceholder(),
