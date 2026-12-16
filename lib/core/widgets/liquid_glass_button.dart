@@ -110,11 +110,11 @@ class _LiquidGlassButtonState extends State<LiquidGlassButton> {
       child: ClipRRect(
         borderRadius: BorderRadius.circular(widget.radius),
         child: BackdropFilter(
-          filter: ui.ui.ui.ui.ImageFilter.blur(sigmaX: glass.blurSigmaX * 0.6, sigmaY: glass.blurSigmaY * 0.6),
+          filter: ImageFilter.blur(sigmaX: glass.blurSigmaX * 0.6, sigmaY: glass.blurSigmaY * 0.6),
           child: Center(
             child: widget.loading
                 ? (widget.loadingIndicator ??
-                    const CircularProgressIndicator(
+                    CircularProgressIndicator(
                       strokeWidth: 2.5,
                       valueColor: AlwaysStoppedAnimation<Color>(text),
                     ))

@@ -71,7 +71,7 @@ class _IncomingCallScreenState extends ConsumerState<IncomingCallScreen> {
                       shape: BoxShape.circle,
                       radius: 75,
                       
-                      height: 150,
+                      
                       child: ClipOval(
                         child: (call.callerPhotoUrl != null &&
                                 call.callerPhotoUrl!.isNotEmpty)
@@ -79,7 +79,7 @@ class _IncomingCallScreenState extends ConsumerState<IncomingCallScreen> {
                                 call.callerPhotoUrl!,
                                 fit: BoxFit.cover,
                                 
-                                height: 150,
+                                
                                 errorBuilder: (_, __, ___) =>
                                     const _AvatarPlaceholder(),
                               )

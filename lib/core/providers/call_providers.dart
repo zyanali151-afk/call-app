@@ -1,3 +1,4 @@
+import 'package:call_app/core/providers/call_providers.dart';
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -17,4 +18,8 @@ final activeCallProvider = Provider<CallInfo?>((ref) {
 /// Provider for the native call bridge (useful for direct channel access).
 final nativeCallBridgeProvider = Provider<NativeCallBridge>((ref) {
   return NativeCallBridge.instance;
+});
+
+final callNotifierProvider = StateNotifierProvider<CallNotifier, CallInfo>((ref) {
+  return CallNotifier();
 });

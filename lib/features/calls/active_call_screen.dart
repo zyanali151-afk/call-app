@@ -86,7 +86,7 @@ class _ActiveCallScreenState extends ConsumerState<ActiveCallScreen> {
                     LiquidGlassCard(
                       shape: BoxShape.circle,
                       radius: 60,
-                      width: 120,
+                      
                       height: 120,
                       child: ClipOval(
                         child: (call.callerPhotoUrl != null &&
@@ -94,7 +94,7 @@ class _ActiveCallScreenState extends ConsumerState<ActiveCallScreen> {
                             ? Image.network(
                                 call.callerPhotoUrl!,
                                 fit: BoxFit.cover,
-                                width: 120,
+                                
                                 height: 120,
                                 errorBuilder: (_, __, ___) =>
                                     const _ActiveAvatarPlaceholder(),
@@ -119,7 +119,7 @@ class _ActiveCallScreenState extends ConsumerState<ActiveCallScreen> {
                         fontSize: 18,
                         fontWeight: FontWeight.w500,
                         color: call.isOnHold
-                            ? context.glass.error
+                            ? Colors.red.shade700
                             : glass.textSecondary,
                       ),
                     ).animate().fadeIn(delay: 500.ms, curve: Curves.easeInOutCubic),
@@ -229,7 +229,7 @@ class _ActiveCallScreenState extends ConsumerState<ActiveCallScreen> {
       mainAxisSize: MainAxisSize.min,
       children: [
         LiquidGlassContainer(
-          width: 80,
+          
           height: 80,
           radius: 40,
           padding: EdgeInsets.zero,

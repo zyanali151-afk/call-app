@@ -15,6 +15,8 @@ import '../../core/theme/app_theme.dart';
 /// - Inner highlight gradient for light refraction
 /// - Soft drop shadow
 class LiquidGlassCard extends StatelessWidget {
+  final double? width;
+  final double? height;
   final Widget child;
   final double blurSigmaX;
   final double blurSigmaY;
@@ -30,6 +32,8 @@ class LiquidGlassCard extends StatelessWidget {
   final Border? customBorder;
 
   const LiquidGlassCard({
+    this.width,
+    this.height,
     super.key,
     required this.child,
     this.blurSigmaX = 20.0,
@@ -83,7 +87,7 @@ class LiquidGlassCard extends StatelessWidget {
             ? BorderRadius.circular(radius)
             : BorderRadius.circular(radius),
         child: BackdropFilter(
-          filter: ui.ui.ui.ui.ImageFilter.blur(sigmaX: blurSigmaX, sigmaY: blurSigmaY),
+          filter: ImageFilter.blur(sigmaX: blurSigmaX, sigmaY: blurSigmaY),
           child: Container(
             decoration: BoxDecoration(
               color: overlay,

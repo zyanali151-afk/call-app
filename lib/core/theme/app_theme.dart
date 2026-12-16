@@ -267,22 +267,12 @@ class LiquidGlassThemeData {
 }
 
 /// Convenience to read LiquidGlassTheme from context.
-extension LiquidGlassThemeContext on BuildContext {
-  LiquidGlassTheme get glass => Theme.of(this).extension<LiquidGlassTheme>()!;
-}
 
 // Add this extension at the end of the file
-extension LiquidGlassThemeContext on BuildContext {
-  LiquidGlassTheme get glass =>
-      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
-}
 
 extension LiquidGlassThemeContext on BuildContext {
-  LiquidGlassTheme get glass =>
-      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
-}
-
-extension LiquidGlassThemeContext on BuildContext {
-  LiquidGlassTheme get glass =>
-      Theme.of(this).extension<LiquidGlassTheme>() ?? LiquidGlassTheme();
+  LiquidGlassTheme get glass {
+    final ext = Theme.of(this).extension<LiquidGlassTheme>();
+    return ext ?? LiquidGlassTheme.defaultTheme;
+  }
 }
