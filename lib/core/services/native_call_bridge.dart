@@ -35,7 +35,7 @@ class NativeCallBridge {
           (event) => onCallEvent?.call(event.cast<String, dynamic>()),
           onError: (err) => print('Call event stream error: $err'),
         );
-    _recordingChannel.setMethodCallHandler((call) async { await _handleRecordingMethod(call); });
+    _recordingChannel.setMethodCallHandler((call) async { _handleRecordingMethod(call); });
   }
 
   void _handleRecordingMethod(MethodCall call) {

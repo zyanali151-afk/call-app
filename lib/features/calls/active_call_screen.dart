@@ -230,7 +230,7 @@ class _ActiveCallScreenState extends ConsumerState<ActiveCallScreen> {
       children: [
         LiquidGlassContainer(
           
-          height: 80,
+          
           radius: 40,
           padding: EdgeInsets.zero,
           onTap: onPressed,

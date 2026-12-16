@@ -273,6 +273,15 @@ class LiquidGlassThemeData {
 extension LiquidGlassThemeContext on BuildContext {
   LiquidGlassTheme get glass {
     final ext = Theme.of(this).extension<LiquidGlassTheme>();
-    return ext ?? LiquidGlassTheme.defaultTheme;
+    return ext ?? _fallbackGlassTheme;
   }
 }
+
+final LiquidGlassTheme _fallbackGlassTheme = LiquidGlassTheme(
+  surface: const Color(0xFF1E1E1E),
+  blurSigmaX: 12.0,
+  blurSigmaY: 12.0,
+  borderWidth: 1.0,
+  cardRadius: 20.0,
+  buttonRadius: 16.0,
+);

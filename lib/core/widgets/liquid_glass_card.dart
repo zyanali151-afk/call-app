@@ -1,3 +1,4 @@
+import 'dart:ui' show ImageFilter;
 import 'dart:ui' as ui;
 import 'package:flutter/services.dart';
 import 'dart:ui' as ui;
@@ -118,7 +119,7 @@ class LiquidGlassCard extends StatelessWidget {
 
     return _GlassTapRegion(
       child: card,
-      onTap: onTap,
+      onTap: onTap ?? () {},
       animate: animateOnTap,
       glass: glass,
     );
@@ -221,7 +222,7 @@ class LiquidGlassContainer extends StatelessWidget {
 
     if (onTap == null) return widget;
     return InkWell(
-      onTap: onTap,
+      onTap: onTap ?? () {},
       borderRadius: BorderRadius.circular(radius),
       child: widget,
     );
